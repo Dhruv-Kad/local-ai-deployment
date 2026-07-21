@@ -3,8 +3,7 @@ services:
     image: ollama/ollama:latest
     container_name: lad-ollama
     restart: unless-stopped
-    # No host port published: only the gateway can reach Ollama, forcing all
-    # traffic through the access-control layer.
+    # No host port published: only the gateway can reach Ollama
     expose:
       - "11434"
     volumes:
